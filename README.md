@@ -22,7 +22,7 @@ Este repositorio contiene el desarrollo práctico de tres aplicaciones de aprend
 ```text
 .
 ├── clustering_20newsgroups.ipynb
-├── eigenfaces_pca.ipynb
+├── eigenfaces_PCA_vF.ipynb
 ├── recomendador_articulos_nmf.ipynb
 ├── requirements.txt
 └── README.md
